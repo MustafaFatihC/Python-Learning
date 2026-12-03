@@ -22,3 +22,4 @@ screen.onkey(sağ , "Right")
 screen.onkey(sol , "Left")
 
 turtle.done()
+
